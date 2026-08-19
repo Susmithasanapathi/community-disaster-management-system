@@ -319,3 +319,5 @@ OpenCV image processing. Performs Canny Edge detection (structural density) and 
 ## 👥 Contributors
 *   **Antigravity QA & Engineering Team**
 *   **Community Emergency Preparedness Coalition**
+#   c o m m u n i t y - d i s a s t e r - m a n a g e m e n t - s y s t e m  
+ 
